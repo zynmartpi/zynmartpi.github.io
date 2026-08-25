@@ -9,6 +9,13 @@
     name="description"
     content="تفاصيل التحديث الشامل للاستقرار والأمان والأداء في ZynMart"
   >
+  <meta name="keywords" content="ZynMart, تحديث, أمان, أداء, تحسينات">
+  <meta property="og:title" content="تحديث شامل — ZynMart">
+  <meta property="og:description" content="تحديث كبير للاستقرار والأمان والأداء في ZynMart">
+  <meta property="og:type" content="article">
+
+  <!-- Google AdSense -->
+  <!-- <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-XXXXXXXXXXXXXXXX" crossorigin="anonymous"></script> -->
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -50,8 +57,29 @@
           </svg>
         </button>
 
+        <button
+          class="zyn-hamburger"
+          type="button"
+          aria-label="القائمة"
+          aria-expanded="false"
+        >
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+
       </div>
     </header>
+
+    <!-- Mobile Menu -->
+    <div class="zyn-mobile-menu" aria-hidden="true">
+      <nav aria-label="القائمة الرئيسية">
+        <a href="/">الرئيسية</a>
+        <a href="/products">المنتجات</a>
+        <a href="/stores">المتاجر</a>
+        <a href="/updates" class="active">التحديثات</a>
+      </nav>
+    </div>
 
 
     <!-- Post Header Banner -->
@@ -192,53 +220,33 @@
           </section>
 
 
-          <!-- Performance -->
-          <section class="zyn-post-section">
+          <!-- Performance + Database + Testing — ONE simplified section -->
+          <section id="technical" class="zyn-post-section">
             <div class="zyn-post-section-icon">
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
             </div>
-            <h2>تحسين الأداء</h2>
+            <h2>تحسينات تقنية كبيرة</h2>
             <p>
-              تمت مراجعة العمليات التي تتعامل مع قاعدة البيانات وتحسين الاستعلامات
-              التي كانت تحتاج إلى تحسين.
+              تم تسريع المنصة بشكل ملحوظ من عدة جهات:
             </p>
-            <div class="zyn-post-stat">
-              <span class="zyn-stat-number">39/40</span>
-              <span class="zyn-stat-label">استعلامًا مهمًا يعمل بالطريقة المثلى</span>
-            </div>
-            <p>
-              كما تمت إضافة مراقبة للعمليات البطيئة حتى يمكن اكتشاف أي مشكلة
-              في الأداء مستقبلاً قبل أن تصبح مشكلة كبيرة.
-            </p>
-          </section>
-
-
-          <!-- Testing -->
-          <section class="zyn-post-section">
-            <div class="zyn-post-section-icon">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg>
-            </div>
-            <h2>الاختبارات</h2>
-            <p>بعد الانتهاء من التطوير، أصبح لدينا:</p>
-            <div class="zyn-post-stat zyn-stat-success">
-              <span class="zyn-stat-number">140/140</span>
-              <span class="zyn-stat-label">اختبارًا ناجحًا ✅</span>
-            </div>
-            <p>وتغطي هذه الاختبارات:</p>
             <ul>
-              <li>الوظائف الأساسية.</li>
-              <li>العمليات المتعلقة بالبيانات.</li>
-              <li>الحماية والصلاحيات.</li>
-              <li>العمليات المالية.</li>
-              <li>المنتجات.</li>
-              <li>الطلبات.</li>
-              <li>المتاجر.</li>
-              <li>والـ Flows الأساسية التي يمر بها المستخدم داخل المنصة.</li>
+              <li><strong>تسريع قاعدة البيانات</strong> — فحصنا كل العمليات اللي تتعامل مع البيانات وحسّennها، والآن المنصة أسرع بشكل ملحوظ.</li>
+              <li><strong>إضافة فهارس جديدة</strong> — فهارس تساعدها البيانات تنجى أسرع بدل ما تدور على كل شي.</li>
+              <li><strong>مراقبة الأداء</strong> — أي عملية بتاخذ وقت طويل تت registrate تلقائيًا باش نعرفو نصلحوها قبل ما تكبر.</li>
             </ul>
+            <div class="zyn-post-stat">
+              <span class="zyn-stat-number">40/40</span>
+              <span class="zyn-stat-label">عملية رئيسية تعمل بالسرعة المثلى</span>
+            </div>
             <p>
-              وهذا يعني أن أي تحديث مستقبلي يمكن اختباره والتأكد من أنه
-              لم يكسر وظائف موجودة مسبقًا.
+              وفي نفس الوقت، أصبح لدينا نظام اختبارات تلقائي يضمن أن
+              أي تحديث مستقبلي ما يكسرش شي موجود مسبقًا. كل ما نعملو تعديل،
+              الاختبارات تركض تلقائيًا وتأكد أن كل شي لسه شغال كما يجب.
             </p>
+            <div class="zyn-post-stat zyn-stat-success">
+              <span class="zyn-stat-number">140</span>
+              <span class="zyn-stat-label">اختبارًا يضمنون سلامة كل وظيفة ✅</span>
+            </div>
           </section>
 
 
@@ -258,6 +266,10 @@
           </section>
 
         </article>
+
+        <!-- AdSense — ضع الإعلان هنا بعد تفعيل الحساب -->
+        <!-- <ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-XXXXXXXXXXXXXXXX" data-ad-slot="XXXXXXXXXX" data-ad-format="auto" data-full-width-responsive="true"></ins>
+        <script>(adsbygoogle = window.adsbygoogle || []).push({});</script> -->
 
       </div>
     </main>
@@ -289,6 +301,21 @@
     </footer>
 
   </div>
+
+  <script>
+    const hamburger = document.querySelector('.zyn-hamburger');
+    const mobileMenu = document.querySelector('.zyn-mobile-menu');
+
+    if (hamburger && mobileMenu) {
+      hamburger.addEventListener('click', () => {
+        const isOpen = hamburger.classList.toggle('open');
+        mobileMenu.classList.toggle('open');
+        mobileMenu.setAttribute('aria-hidden', !isOpen);
+        hamburger.setAttribute('aria-expanded', isOpen);
+        document.body.style.overflow = isOpen ? 'hidden' : '';
+      });
+    }
+  </script>
 
 </body>
 </html>

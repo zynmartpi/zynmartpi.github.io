@@ -466,13 +466,20 @@ img {
   }
 
   .zyn-post-flow {
-    flex-direction: column;
-    align-items: flex-start;
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+    padding: 16px;
     gap: 8px;
+    scroll-snap-type: x mandatory;
+  }
+
+  .zyn-flow-step {
+    scroll-snap-align: start;
   }
 
   .zyn-flow-arrow {
-    transform: rotate(90deg);
+    flex-shrink: 0;
   }
 
   .zyn-stat-number {
@@ -1156,6 +1163,84 @@ img {
 }
 
 /* =========================================================
+   HAMBURGER + MOBILE MENU
+   ========================================================= */
+
+.zyn-hamburger {
+  display: none;
+  width: 44px;
+  height: 44px;
+  flex: 0 0 auto;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  background: none;
+}
+
+.zyn-hamburger span {
+  display: block;
+  width: 22px;
+  height: 2px;
+  background: #333;
+  border-radius: 2px;
+  transition: 0.3s ease;
+}
+
+.zyn-hamburger.open span:nth-child(1) {
+  transform: translateY(7px) rotate(45deg);
+}
+
+.zyn-hamburger.open span:nth-child(2) {
+  opacity: 0;
+}
+
+.zyn-hamburger.open span:nth-child(3) {
+  transform: translateY(-7px) rotate(-45deg);
+}
+
+.zyn-mobile-menu {
+  display: none;
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  z-index: 99;
+  background: #fff;
+  padding-top: 90px;
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity 0.3s ease, visibility 0.3s ease;
+}
+
+.zyn-mobile-menu.open {
+  opacity: 1;
+  visibility: visible;
+}
+
+.zyn-mobile-menu nav {
+  display: flex;
+  flex-direction: column;
+  padding: 20px 40px;
+}
+
+.zyn-mobile-menu nav a {
+  display: block;
+  padding: 16px 0;
+  color: #333;
+  font-size: 18px;
+  font-weight: 700;
+  border-bottom: 1px solid rgba(0, 0, 0, 0.06);
+  transition: color var(--zyn-transition);
+}
+
+.zyn-mobile-menu nav a:hover,
+.zyn-mobile-menu nav a.active {
+  color: var(--zyn-accent);
+}
+
+/* =========================================================
    TABLET
    ========================================================= */
 
@@ -1231,6 +1316,14 @@ img {
 
   .zyn-nav {
     display: none;
+  }
+
+  .zyn-hamburger {
+    display: flex;
+  }
+
+  .zyn-mobile-menu {
+    display: block;
   }
 
   .zyn-search-btn {

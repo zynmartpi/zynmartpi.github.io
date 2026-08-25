@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://zynmartpi.github.io/updatezyn/sitemap.xml

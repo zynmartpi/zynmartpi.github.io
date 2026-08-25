@@ -7,8 +7,15 @@
   <title>ما الذي يجعل ZYNMART مختلفًا؟ — ZynMart</title>
   <meta
     name="description"
-    content="لماذا يختار المستخدم ZYNMART بدل أي سوق إلكتروني آخر"
+    content="لماذا يختار المستخدم ZYNMART بدل أي سوق إلكتروني آخر — رؤية المنصة الشاملة"
   >
+  <meta name="keywords" content="ZynMart, رؤية, سوق إلكتروني, Pi Network, ZYN, ميزات">
+  <meta property="og:title" content="ما الذي يجعل ZYNMART مختلفًا؟">
+  <meta property="og:description" content="رؤية ZynMart الشاملة — تجارة + مجتمع + دفع + طلبات + تواصل في منظومة واحدة">
+  <meta property="og:type" content="article">
+
+  <!-- Google AdSense -->
+  <!-- <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-XXXXXXXXXXXXXXXX" crossorigin="anonymous"></script> -->
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -50,8 +57,29 @@
           </svg>
         </button>
 
+        <button
+          class="zyn-hamburger"
+          type="button"
+          aria-label="القائمة"
+          aria-expanded="false"
+        >
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+
       </div>
     </header>
+
+    <!-- Mobile Menu -->
+    <div class="zyn-mobile-menu" aria-hidden="true">
+      <nav aria-label="القائمة الرئيسية">
+        <a href="/">الرئيسية</a>
+        <a href="/products">المنتجات</a>
+        <a href="/stores">المتاجر</a>
+        <a href="/updates" class="active">التحديثات</a>
+      </nav>
+    </div>
 
 
     <!-- Post Header Banner -->
@@ -256,6 +284,10 @@
 
         </article>
 
+        <!-- AdSense — ضع الإعلان هنا بعد تفعيل الحساب -->
+        <!-- <ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-XXXXXXXXXXXXXXXX" data-ad-slot="XXXXXXXXXX" data-ad-format="auto" data-full-width-responsive="true"></ins>
+        <script>(adsbygoogle = window.adsbygoogle || []).push({});</script> -->
+
       </div>
     </main>
 
@@ -286,6 +318,21 @@
     </footer>
 
   </div>
+
+  <script>
+    const hamburger = document.querySelector('.zyn-hamburger');
+    const mobileMenu = document.querySelector('.zyn-mobile-menu');
+
+    if (hamburger && mobileMenu) {
+      hamburger.addEventListener('click', () => {
+        const isOpen = hamburger.classList.toggle('open');
+        mobileMenu.classList.toggle('open');
+        mobileMenu.setAttribute('aria-hidden', !isOpen);
+        hamburger.setAttribute('aria-expanded', isOpen);
+        document.body.style.overflow = isOpen ? 'hidden' : '';
+      });
+    }
+  </script>
 
 </body>
 </html>

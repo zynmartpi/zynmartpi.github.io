@@ -4,11 +4,20 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-  <title>ZynMart — التحديثات</title>
+  <title>ZynMart — آخر التحديثات والتطورات</title>
   <meta
     name="description"
-    content="آخر تحديثات وتطورات ZynMart"
+    content="تابع آخر تحديثات وتطورات منصة ZynMart — سوق مبني للمجتمع على شبكة Pi Network"
   >
+  <meta name="keywords" content="ZynMart, ZYN, Pi Network, سوق إلكتروني, تحديثات">
+  <meta name="author" content="ZynMart Team">
+  <meta property="og:title" content="ZynMart — آخر التحديثات">
+  <meta property="og:description" content="تابع آخر تحديثات وتطورات منصة ZynMart">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://zynmartpi.github.io/updatezyn/">
+
+  <!-- Google AdSense — ضع pub-XXXXXXXXXXXXXXXX الخاص بك هنا -->
+  <!-- <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-XXXXXXXXXXXXXXXX" crossorigin="anonymous"></script> -->
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -50,8 +59,29 @@
           </svg>
         </button>
 
+        <button
+          class="zyn-hamburger"
+          type="button"
+          aria-label="القائمة"
+          aria-expanded="false"
+        >
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+
       </div>
     </header>
+
+    <!-- Mobile Menu -->
+    <div class="zyn-mobile-menu" aria-hidden="true">
+      <nav aria-label="القائمة الرئيسية">
+        <a href="/">الرئيسية</a>
+        <a href="/products">المنتجات</a>
+        <a href="/stores">المتاجر</a>
+        <a href="/updates" class="active">التحديثات</a>
+      </nav>
+    </div>
 
 
     <!-- Main -->
@@ -81,6 +111,10 @@
       <!-- Updates -->
       <section class="zyn-updates-section">
         <div class="zyn-container">
+
+          <!-- AdSense — ضع الإعلان هنا بعد تفعيل الحساب -->
+          <!-- <ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-XXXXXXXXXXXXXXXX" data-ad-slot="XXXXXXXXXX" data-ad-format="auto" data-full-width-responsive="true"></ins>
+          <script>(adsbygoogle = window.adsbygoogle || []).push({});</script> -->
 
           <div class="zyn-posts-container">
 
@@ -167,6 +201,49 @@
             </article>
 
 
+            <!-- Update 3 — تحسينات تقنية -->
+            <article class="zyn-update-card">
+
+              <a
+                href="update.html#technical"
+                class="zyn-update-image"
+                aria-label="تحسينات تقنية كبيرة"
+              >
+                <div class="zyn-update-gradient gradient-blue">
+                  <span>03</span>
+                  <strong>IMPROVEMENTS</strong>
+                </div>
+              </a>
+
+              <div class="zyn-update-content">
+
+                <div class="zyn-update-meta">
+                  <span class="tag">AMÉLIORATION</span>
+                  <time datetime="2026-08-25">
+                    25 أغسطس 2026
+                  </time>
+                </div>
+
+                <h2>
+                  تحسينات تقنية كبيرة
+                </h2>
+
+                <p>
+                  تسريع شامل لقاعدة البيانات، فحص واستقرار
+                  لـ 40 استعلام، نظام اختبارات تلقائي يضمن
+                  عدم كسر أي شي عند كل تحديث.
+                </p>
+
+                <a href="update.html#technical" class="zyn-read-more">
+                  اقرأ المزيد
+                  <span>←</span>
+                </a>
+
+              </div>
+
+            </article>
+
+
 
 
           </div>
@@ -207,6 +284,21 @@
     </footer>
 
   </div>
+
+  <script>
+    const hamburger = document.querySelector('.zyn-hamburger');
+    const mobileMenu = document.querySelector('.zyn-mobile-menu');
+
+    if (hamburger && mobileMenu) {
+      hamburger.addEventListener('click', () => {
+        const isOpen = hamburger.classList.toggle('open');
+        mobileMenu.classList.toggle('open');
+        mobileMenu.setAttribute('aria-hidden', !isOpen);
+        hamburger.setAttribute('aria-expanded', isOpen);
+        document.body.style.overflow = isOpen ? 'hidden' : '';
+      });
+    }
+  </script>
 
 </body>
 </html>
