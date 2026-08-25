@@ -905,6 +905,14 @@ img {
   );
 }
 
+.gradient-orange {
+  background: linear-gradient(
+    120deg,
+    #d97706 0%,
+    #f59e0b 100%
+  );
+}
+
 /* Image labels */
 
 .zyn-update-gradient span {
